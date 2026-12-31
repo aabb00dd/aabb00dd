@@ -18,7 +18,3 @@ I build end-to-end software and ML systems, from data pipelines and model evalua
 - **[E-commerce Customer Sales Dashboard](https://github.com/aabb00dd/ecommerce-customer-sales-dashboard)** · Built an incremental Olist analytics platform with PySpark, dbt, PostgreSQL, and Power BI. Reconciled **99,441 orders** and **R$15.42M** in delivered revenue; dbt builds pass **73 data tests**.
 - **[Enterprise AI Knowledge Platform — Fieldwork](https://github.com/aabb00dd/enterprise-ai-knowledge-platform)** · Developed an industrial documentation assistant with hybrid retrieval, page-cited answers, and role-based access controls, supported by a held-out retrieval and answer-quality benchmark.
 - **[Industrial IoT Maintenance Platform — ForgeWatch](https://github.com/aabb00dd/industrial-iot-maintenance-platform)** · Built Kafka telemetry processing, equipment alerts, and maintenance work orders. In a synthetic 100-events/s load test, persisted **95.11 events/s** with **59.61 ms HTTP P95**.
-
-## Connect
-
-[Portfolio](https://aabb00dd.github.io) · [LinkedIn](https://www.linkedin.com/in/abdalrahman-mohammed-987268238/)
